@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cola Pages</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    background: #fafaf8; color: #1a1a1a;
+    display: flex; justify-content: center; padding: 80px 24px;
+  }
+  .card {
+    background: #fff; border: 1px solid #e8e5e0; border-radius: 12px;
+    padding: 40px 48px; max-width: 520px; width: 100%;
+  }
+  h1 { font-size: 22px; font-weight: 700; margin-bottom: 8px; }
+  .subtitle { color: #999; font-size: 14px; margin-bottom: 28px; }
+  .page {
+    display: block; padding: 14px 16px; margin-bottom: 8px;
+    border: 1px solid #e8e5e0; border-radius: 8px; text-decoration: none;
+    color: #1a1a1a; transition: border-color 0.2s;
+  }
+  .page:hover { border-color: #c0392b; }
+  .page .title { font-size: 16px; font-weight: 600; }
+  .page .path { font-size: 13px; color: #999; margin-top: 4px; }
+  footer { margin-top: 32px; color: #ccc; font-size: 12px; text-align: center; }
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Cola Pages</h1>
+  <p class="subtitle">Deployed via Cola · github.com/ranshaomeng/cola-pages</p>
+  <a class="page" href="liurun-landing-war/">
+    <div class="title">落地之战 — 刘润年中大课</div>
+    <div class="path">liurun-landing-war/</div>
+  </a>
+  <footer>More pages will appear here as they are deployed.</footer>
+</div>
+</body>
+</html>
