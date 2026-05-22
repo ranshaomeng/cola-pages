@@ -1,0 +1,1 @@
+# cola-pages\n\nShared GitHub Pages for Cola deployments.
